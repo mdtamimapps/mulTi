@@ -11,8 +11,8 @@ android {
         applicationId = "com.example.multiaichat"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2          // প্রতিবার নতুন APK Release করলে বাড়াবে (2, 3, 4...)
+        versionName = "1.1.0"    // GitHub Release tag-এর সাথে মিল রাখবে (v1.1.0)
     }
 
     buildTypes {
@@ -45,4 +45,5 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.webkit:webkit:1.12.1")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
 }
